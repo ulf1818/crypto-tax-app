@@ -1,7 +1,9 @@
-const config = {
+
+// postcss.config.mjs  (empfohlen; .js geht auch)
+export default {
   plugins: {
-    "@tailwindcss/postcss": {},
+    '@tailwindcss/postcss': {},   // richtig für v4
+    // autoprefixer: {},          // optional
   },
 };
 
-export default config;
